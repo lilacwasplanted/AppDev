@@ -4,13 +4,21 @@
  * Public
  * Protected - The owning class and any subclasses
  * Internal - All classes within  the same assembly
- * Protected Internal
- * Private Protected
+ * Protected Internal - Union of Protected and Internal
+ * Private Protected - Intersection of Protected and Internal
  */
+
+using AppDev.Models;
+using AppDev.Weeks;
+
 internal class Program
 {
+
     private static void Main(string[] args)
     {
-        Console.WriteLine("Open Up The Door!");
+    NumbGuessing ng = new NumbGuessing();
+
+        wk1.Run();
+        ng.Run();
     }
 }
